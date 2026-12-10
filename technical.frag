@@ -72,7 +72,7 @@ void main(void) {
 	float a = 0.7;
 
 
-	for(int i = 0; i < 3; ++i) {
+	for(int i = 0; i < 2; ++i) {
 		float v1 = voronoi(uv * f + 1.0 + time * 0.2 , 0.1);
 		v1 = pow(v1, 2.0);
 		value += a * rand(v1 * 5.5 + 0.1);
@@ -86,8 +86,8 @@ void main(void) {
 	}
 
 	vec3 color;
-	color += vec3(0.75, 0.0, 1.0) * value;
-	color += vec3(0.75, 0.0, 1.0) * light;
+	color += vec3(0.6, 0.6, 1.0) * value;
+	color += vec3(0.6, 0.6, 1.0) * light;
 
 	fragmentColor = vec4(color, 1.0);
 }
