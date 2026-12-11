@@ -13,7 +13,6 @@ layout(std140) uniform Uniforms {
 out vec4 fragmentColor;
 
 void main( void ) {
-
 	vec3 Color = vec3(sin(time), 0.3, 0.9);
 	float col = -0.2;
 	vec2 a = (gl_FragCoord.xy * 2.0 - resolution) / min(resolution, resolution.y);
