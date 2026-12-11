@@ -13,7 +13,7 @@ layout(std140) uniform Uniforms {
 out vec4 fragmentColor;
 
 vec3 snowflake(vec3 coords, vec2 pxPos) {
-	float focalPlane = 0.5 + 2.5 * mouse.x;
+	float focalPlane = 0.5 + 2.5;
 	float iris = 0.01;
 
 	float pxDiam = abs(coords.z - focalPlane) * iris;
@@ -33,7 +33,7 @@ void main( void ) {
 	vec2 pos = ( gl_FragCoord.xy / resolution.xy ) - 0.5;
 	pos.y *= resolution.y / resolution.x;
 
-	gl_FragColor.rgb = vec3(0.04, 0.13, 0.19);
+	fragmentColor.rgb = vec3(0.04, 0.13, 0.19);
 	for (int i=0; i<150; i++) {
 		vec3 c = vec3(0);
 		c.z = fract(sin(float(i) * 25.643) * 735.5373);
