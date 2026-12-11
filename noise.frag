@@ -1,7 +1,9 @@
 /* Noise */
 /* https://glslsandbox.com/e#109688.0 */
 
-precision highp float;
+#version 460
+
+precision mediump float;
 
 layout(std140) uniform Uniforms {
     float time;

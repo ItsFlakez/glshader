@@ -1,13 +1,14 @@
 /* Dots */
 /* https://glslsandbox.com/e#106842.1 */
 
-precision highp float;
+#version 460
+
+precision mediump float;
 
 layout(std140) uniform Uniforms {
     float time;
     vec2 resolution;
 };
-
 
 out vec4 fragmentColor;
 

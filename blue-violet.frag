@@ -1,7 +1,6 @@
 /* Blue Violet */
 /* https://glslsandbox.com/e#92560.0 */
 
-
 #version 460
 
 precision mediump float;
@@ -14,7 +13,6 @@ layout(std140) uniform Uniforms {
 const int complexity = 20;
 const float fluid_speed = 5.0;
 const float color_intensity = 0.2;
-uniform sampler2D sTexture;
 
 out vec4 fragmentColor;
 

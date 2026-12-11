@@ -2,7 +2,6 @@
 
 precision mediump float;
 
-
 layout(std140) uniform Uniforms {
     float time;
     vec2 resolution;
